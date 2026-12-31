@@ -1,9 +1,9 @@
 {
- "version": "0.8.7",
- "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.7",
- "notes": "- Nhập mã 6 số dễ hơn: máy không hiện nút Nhập mã (như một số máy vivo) có phím số ngay trên thông báo.\n- Hình trên xe mượt hơn ở máy yếu: máy RAM 4 GB trở xuống dùng 720p khi xe cho chọn. Máy khác nếu vẽ chậm thì lần kết nối sau tự chuyển sang 720p. Muốn tự chọn thì vào Nâng cao, Cài đặt, Kết nối xe, Độ phân giải tối đa.\n- Máy RAM 3 GB trở xuống: cài mới thì mở sẵn một bản đồ, đổi bố cục được bất cứ lúc nào.",
- "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.7/VexorAuto-0.8.7.apk",
- "name": "VexorAuto-0.8.7.apk",
- "size": 34408267,
- "sha256": "68f337df16f5041bfe1ddc0984dcf904bc3236d761102b080a4d9e0754096a67"
+ "version": "0.8.8",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.8",
+ "notes": "- Cuối phần cài đặt, app hỏi máy có dùng app ngân hàng không. Chọn Có là app bật luôn, để app ngân hàng mở được khi bạn không đi xe.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.8/VexorAuto-0.8.8.apk",
+ "name": "VexorAuto-0.8.8.apk",
+ "size": 34409084,
+ "sha256": "2f9e705bb3128c0899ae7743dd518a6c8b1fe87ff6291ca8decb79ee97bf870e"
 }
