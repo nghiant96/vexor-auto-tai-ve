@@ -1,9 +1,9 @@
 {
- "version": "0.7.0",
- "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.7.0",
- "notes": "- Có mục Góp ý: kể xe bạn chạy thế nào, báo lỗi hoặc đề xuất ngay trong app.\n- Ô nhập không còn bị bàn phím che.",
- "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.7.0/VexorAuto-0.7.0.apk",
- "name": "VexorAuto-0.7.0.apk",
- "size": 34349675,
- "sha256": "124c4967a55b38232e3998dd8534f00260797e4fb4934acf16d3829578a4a181"
+ "version": "0.8.0",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.0",
+ "notes": "- Có mục App ngân hàng: gỡ lỗi chỉ bật lúc đi xe, còn lại tắt để app ngân hàng không chặn vì lý do này. Mặc định đang tắt, bạn bật trong app. Xem hướng dẫn có hình: https://auto.vexor.one/#ngan-hang\n- Trên máy bị mất kết nối khi cắm cáp vào xe, app nối lại sau vài giây mà không cần Wi-Fi.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.0/VexorAuto-0.8.0.apk",
+ "name": "VexorAuto-0.8.0.apk",
+ "size": 34369610,
+ "sha256": "0ca409f5c159e2c84a615a6095f4861c34f4994a080a7fe5b46cc7d93839a516"
 }
