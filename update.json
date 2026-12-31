@@ -1,9 +1,9 @@
 {
- "version": "0.6.2",
- "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.6.2",
- "notes": "- Màu nền dịu mắt hơn trên điện thoại và màn hình xe.\n- Ô nhạc hiện biểu tượng app đang phát khi bài hát không có ảnh bìa.\n- Trang chính cho biết ngay app bạn đang chọn và ngày hết hạn.",
- "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.6.2/VexorAuto-0.6.2.apk",
- "name": "VexorAuto-0.6.2.apk",
- "size": 34331263,
- "sha256": "d04f3f3dce7ef5d242621c2b9809ba2017140115d9744cde9d6f51baab5193b9"
+ "version": "0.7.0",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.7.0",
+ "notes": "- Có mục Góp ý: kể xe bạn chạy thế nào, báo lỗi hoặc đề xuất ngay trong app.\n- Ô nhập không còn bị bàn phím che.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.7.0/VexorAuto-0.7.0.apk",
+ "name": "VexorAuto-0.7.0.apk",
+ "size": 34349675,
+ "sha256": "124c4967a55b38232e3998dd8534f00260797e4fb4934acf16d3829578a4a181"
 }
