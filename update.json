@@ -1,9 +1,9 @@
 {
- "version": "0.8.5",
- "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.5",
- "notes": "- Điện thoại RAM 4 GB: các app trên xe mở lần lượt thay vì cùng lúc, nên màn hình xe đỡ bị khựng lúc mới kết nối. Vẫn đủ các ô như trước.\n- Báo cáo lỗi ghi lại lý do khi kết nối với xe bị ngắt.",
- "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.5/VexorAuto-0.8.5.apk",
- "name": "VexorAuto-0.8.5.apk",
- "size": 34387438,
- "sha256": "0771c787f38d12aab90ce5c3dbd3bec0b7ce7d1e054db2bc5a50cf72f8cb3241"
+ "version": "0.8.6",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.6",
+ "notes": "- Điện thoại tự báo khi có bản mới, không cần mở app để xem. App hỏi mỗi ngày một lần, mỗi bản chỉ báo một lần. Muốn tắt thì vào mục Cập nhật, tắt Tự kiểm tra bản mới.\n- Có sẵn phần cải tiến của bản 0.8.5: điện thoại RAM 4 GB đỡ bị khựng lúc mới kết nối với xe.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.6/VexorAuto-0.8.6.apk",
+ "name": "VexorAuto-0.8.6.apk",
+ "size": 34404149,
+ "sha256": "f16270d4314fbc11e6cf005e8004e53d038fc10cdb584e8c16b53d366935521e"
 }
