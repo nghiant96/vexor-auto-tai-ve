@@ -1,0 +1,9 @@
+{
+ "version": "0.6.1",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.6.1",
+ "notes": "- App tự tìm bản mới, tải và cài ngay trong app. Dữ liệu được giữ nguyên.\n- Mục Tài khoản: xem gói, ngày hết hạn, mua gói và nhập mã kích hoạt hoặc voucher.\n- Mua ngay từ app bằng chuyển khoản quét mã QR. Tiền vào là điện thoại tự kích hoạt.\n- Tương thích với điện thoại dùng trang bộ nhớ 16 KB.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.6.1/VexorAuto-0.6.1.apk",
+ "name": "VexorAuto-0.6.1.apk",
+ "size": 34331274,
+ "sha256": "8c45ba31527243f34829d02e2f4877476541c0c83cc574fd08a04250a7a3c25e"
+}
