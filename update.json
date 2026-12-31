@@ -1,9 +1,9 @@
 {
- "version": "0.8.2",
- "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.2",
- "notes": "- Rút cáp xe xong khoảng một phút là dùng lại được app ngân hàng. Trước đây, nếu để cáp cắm lâu sau khi rời xe thì có thể phải chờ rất lâu.\n- Nếu app ngân hàng chưa dùng được vì cáp còn cắm, điện thoại sẽ nhắc bạn rút cáp.",
- "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.2/VexorAuto-0.8.2.apk",
- "name": "VexorAuto-0.8.2.apk",
- "size": 34369727,
- "sha256": "b3db07441e44d198f47bbba54c36cb9390b6b27b750928c18f130ff9ecf5043e"
+ "version": "0.8.3",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.3",
+ "notes": "- Máy Xiaomi, Redmi, POCO, OPPO, realme, OnePlus: nếu điện thoại còn tắt một mục cần thiết, app nói rõ đó là mục nào và mở đúng trang để bạn bật. Khi mục đó còn tắt, có thể không chạm được vào app trên màn hình xe và không bật được mục App ngân hàng.\n- Báo cáo lỗi ghi rõ hơn vì sao điện thoại từ chối.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.3/VexorAuto-0.8.3.apk",
+ "name": "VexorAuto-0.8.3.apk",
+ "size": 34387429,
+ "sha256": "872a01232326a496d5cfe28bcbcfc64920ce630cc73dbec2b65e315916cd1f19"
 }
