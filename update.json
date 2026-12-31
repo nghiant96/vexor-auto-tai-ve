@@ -1,9 +1,9 @@
 {
- "version": "0.8.1",
- "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.1",
- "notes": "- App ngân hàng bị chặn sau khi cài Vexor Auto? Mở mục App ngân hàng ở trang chính và bật công tắc, làm một lần. Hướng dẫn có hình: https://auto.vexor.one/#ngan-hang\n- Mục App ngân hàng viết lại cho dễ hiểu.\n- Sửa lỗi có lúc bật công tắc này không được ở lần đầu.",
- "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.1/VexorAuto-0.8.1.apk",
- "name": "VexorAuto-0.8.1.apk",
- "size": 34369342,
- "sha256": "ea1816437a75bbe945c641c3e70c2330805e609b32bb9dad62334d37a82984fe"
+ "version": "0.8.2",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.2",
+ "notes": "- Rút cáp xe xong khoảng một phút là dùng lại được app ngân hàng. Trước đây, nếu để cáp cắm lâu sau khi rời xe thì có thể phải chờ rất lâu.\n- Nếu app ngân hàng chưa dùng được vì cáp còn cắm, điện thoại sẽ nhắc bạn rút cáp.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.2/VexorAuto-0.8.2.apk",
+ "name": "VexorAuto-0.8.2.apk",
+ "size": 34369727,
+ "sha256": "b3db07441e44d198f47bbba54c36cb9390b6b27b750928c18f130ff9ecf5043e"
 }
