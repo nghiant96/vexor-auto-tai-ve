@@ -1,9 +1,9 @@
 {
- "version": "0.8.10",
- "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.10",
- "notes": "- Android 12: bản đồ trên xe không còn tắt khi điện thoại tự tắt màn hình. Điện thoại sẽ sáng mờ trong lúc đi xe. Nếu bạn bấm nút nguồn, hãy bật sáng và mở khóa lại để bản đồ hiện tiếp.\n- Khi không kết nối không dây được với xe, app nói rõ bằng tiếng Việt cần làm gì.\n- App gửi thêm vài số liệu để biết có chạy được với bạn không: đã cài xong chưa, số ngày nối được xe và hiện được app, lần gần nhất, nối bằng cáp hay không dây. Không gửi tên xe, vị trí hay app bạn mở.",
- "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.10/VexorAuto-0.8.10.apk",
- "name": "VexorAuto-0.8.10.apk",
- "size": 34428756,
- "sha256": "9c86fb1d85dece6f2d36523b5ae9e807087e76ebe3ac4f5d852c1c26fb286a0d"
+ "version": "0.8.11",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.11",
+ "notes": "- Cắm vào xe mà xe mở Android Auto của Google? Trang chính giờ có nút Chặn giúp tôi. Máy không cho tắt Android Auto, như một số máy POCO, thì app chỉ cách làm tay.\n- Sửa lỗi xe bị mất tiếng sau khi nhạc khựng lại rồi phát tiếp.\n- Chứng chỉ cho các xe khó tính như VF 6 được app tự tải và tự cập nhật, bạn không phải bấm gì. Không muốn thì tắt trong Nâng cao, Cài đặt, Nâng cao, Chứng chỉ điện thoại.\n- Khi xe chưa nhận điện thoại, app nói rõ đang chờ xe và cần làm gì.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.11/VexorAuto-0.8.11.apk",
+ "name": "VexorAuto-0.8.11.apk",
+ "size": 34431260,
+ "sha256": "b58b387bb5f8c3e7fee055a6eb544d69f2c70875eedc19bf7b1d56b3bf91a5fd"
 }
