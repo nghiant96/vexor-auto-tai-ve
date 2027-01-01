@@ -1,9 +1,9 @@
 {
- "version": "0.8.8",
- "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.8",
- "notes": "- Cuối phần cài đặt, app hỏi máy có dùng app ngân hàng không. Chọn Có là app bật luôn, để app ngân hàng mở được khi bạn không đi xe.",
- "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.8/VexorAuto-0.8.8.apk",
- "name": "VexorAuto-0.8.8.apk",
- "size": 34409084,
- "sha256": "2f9e705bb3128c0899ae7743dd518a6c8b1fe87ff6291ca8decb79ee97bf870e"
+ "version": "0.8.9",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.9",
+ "notes": "- Đầu phần cài đặt, app hỏi đây là máy chính hay máy phụ. Máy chính: app tự bật gỡ lỗi lúc đi xe và tắt khi rời xe, để app ngân hàng mở được. Máy phụ để riêng cho xe: gỡ lỗi luôn bật.\n- Chọn 720p hoặc 1080p ngay ở trang Màn hình xe.\n- Khi bạn tự bật gỡ lỗi USB để cắm máy tính, app báo trước khi tắt và có nút Để yên 2 tiếng.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.9/VexorAuto-0.8.9.apk",
+ "name": "VexorAuto-0.8.9.apk",
+ "size": 34427401,
+ "sha256": "68d6fd269e5918d7a07efe2dc9218f5f408f17406c3896e58002a496822678f1"
 }
