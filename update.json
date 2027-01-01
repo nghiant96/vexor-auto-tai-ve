@@ -1,9 +1,9 @@
 {
- "version": "0.8.11",
- "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.11",
- "notes": "- Cắm vào xe mà xe mở Android Auto của Google? Trang chính giờ có nút Chặn giúp tôi. Máy không cho tắt Android Auto, như một số máy POCO, thì app chỉ cách làm tay.\n- Sửa lỗi xe bị mất tiếng sau khi nhạc khựng lại rồi phát tiếp.\n- Chứng chỉ cho các xe khó tính như VF 6 được app tự tải và tự cập nhật, bạn không phải bấm gì. Không muốn thì tắt trong Nâng cao, Cài đặt, Nâng cao, Chứng chỉ điện thoại.\n- Khi xe chưa nhận điện thoại, app nói rõ đang chờ xe và cần làm gì.",
- "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.11/VexorAuto-0.8.11.apk",
- "name": "VexorAuto-0.8.11.apk",
- "size": 34431260,
- "sha256": "b58b387bb5f8c3e7fee055a6eb544d69f2c70875eedc19bf7b1d56b3bf91a5fd"
+ "version": "0.8.12",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.12",
+ "notes": "- Sửa lỗi các ô trên xe báo \"Chưa kết nối với điện thoại\" khi cắm cáp ở nơi không có Wi-Fi.\n- Sửa lỗi điện thoại mất tiếng khi nối xe hoặc sau khi rút cáp: tiếng tự về lại điện thoại.\n- Mở Google Maps trên điện thoại không còn làm ô bản đồ trên xe bị đen. Chọn địa điểm trên điện thoại, về màn hình chính là bản đồ tự trở lại xe, giữ nguyên địa điểm.\n- Xe đã về P và kéo phanh tay mà app vẫn báo đang chạy: giờ app tự nhận ra sau 5 giây.\n- Máy ít RAM đỡ giật và treo khi mở thêm bản đồ.\n- Nhạc trở lại ổn định hơn sau câu chỉ đường dài.\n- Câu báo trên màn hình xe dễ hiểu hơn, và không còn báo nhầm khi bạn vừa rút cáp.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.12/VexorAuto-0.8.12.apk",
+ "name": "VexorAuto-0.8.12.apk",
+ "size": 34465262,
+ "sha256": "224aa3767b21066719637846a78fffffbb207b9e06487145ab6fcae231ddda91"
 }
