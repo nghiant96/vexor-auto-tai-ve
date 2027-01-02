@@ -1,9 +1,9 @@
 {
- "version": "0.8.12",
- "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.12",
- "notes": "- Sửa lỗi các ô trên xe báo \"Chưa kết nối với điện thoại\" khi cắm cáp ở nơi không có Wi-Fi.\n- Sửa lỗi điện thoại mất tiếng khi nối xe hoặc sau khi rút cáp: tiếng tự về lại điện thoại.\n- Mở Google Maps trên điện thoại không còn làm ô bản đồ trên xe bị đen. Chọn địa điểm trên điện thoại, về màn hình chính là bản đồ tự trở lại xe, giữ nguyên địa điểm.\n- Xe đã về P và kéo phanh tay mà app vẫn báo đang chạy: giờ app tự nhận ra sau 5 giây.\n- Máy ít RAM đỡ giật và treo khi mở thêm bản đồ.\n- Nhạc trở lại ổn định hơn sau câu chỉ đường dài.\n- Câu báo trên màn hình xe dễ hiểu hơn, và không còn báo nhầm khi bạn vừa rút cáp.",
- "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.12/VexorAuto-0.8.12.apk",
- "name": "VexorAuto-0.8.12.apk",
- "size": 34465262,
- "sha256": "224aa3767b21066719637846a78fffffbb207b9e06487145ab6fcae231ddda91"
+ "version": "0.8.13",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.13",
+ "notes": "- Bản đồ và video trên xe mượt hơn, app đỡ tốn sức hơn (điện thoại Android 14 trở lên).\n- Nhạc tự phát lại sau cuộc gọi.\n- Sửa một số trường hợp ô trên xe bị đen.\n- Kết nối ổn định hơn với xe khởi động chậm hoặc khi đường truyền khựng lại.\n- Nút Trang chủ và Quay lại trên xe về đúng màn hình chia ô.\n- Nếu ô bị đen hay lệch hình: vào Nâng cao, Cài đặt, Kết nối xe, tắt “Vẽ ô nhẹ hơn”, rồi rút cáp và cắm lại.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.13/VexorAuto-0.8.13.apk",
+ "name": "VexorAuto-0.8.13.apk",
+ "size": 34498041,
+ "sha256": "99b84958720135f0fc447ef922cffbaf283bd8825b1c7a617ccafe657c9f73bf"
 }
