@@ -1,9 +1,9 @@
 {
- "version": "0.8.19",
- "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.19",
- "notes": "- Nhẹ máy hơn khi bật bong bóng bản đồ hoặc khi có tin nhắn chưa trả lời.\n- Báo lỗi dễ hơn: có ngay ở trang chính, ở đầu mục Trợ giúp và trong Góp ý.\n- Ô bản đồ báo \"đang mở trên điện thoại\": nếu điện thoại không chịu chuyển bản đồ về xe thì app tự mở lại bản đồ trong ô.\n- Xe mở Android Auto của Google thay vì Vexor Auto: mở Vexor Auto lúc cáp đang cắm, chờ khoảng 12 giây là thẻ \"Chặn giúp tôi\" hiện ra. Nút này dùng được cả khi đang bật App ngân hàng.\n- Thông báo lúc chưa cắm xe ghi \"Chưa nối với xe\", không còn câu tiếng Anh.\n- Máy yếu hoặc đang nóng: bong bóng được tính là một app đang mở, nên có thể có một ô chờ bạn chạm mới mở.",
- "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.19/VexorAuto-0.8.19.apk",
- "name": "VexorAuto-0.8.19.apk",
- "size": 34628891,
- "sha256": "bff9e36fb9a63eff289babf078d77c91caa69d8143f496705b64d5f7ce6250c9"
+ "version": "0.8.20",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.20",
+ "notes": "- Phóng to, thu nhỏ bản đồ trên xe bằng hai ngón, nếu màn hình xe nhận được hai ngón.\n- Cáp bị chập chờn: app nối lại sớm hơn, không còn bám vào kết nối đã chết.\n- Nhạc qua cáp bớt bị ngắt khi xe trả lời chậm, và tự chạy lại nếu việc lấy tiếng bị lỗi.\n- Máy Samsung: tiếng trên xe không bị ngắt một nhịp khi mở khóa điện thoại hay mở app.\n- Không dây: điện thoại không ngủ giữa lúc đang nối lại.\n- Xiaomi, OPPO: thẻ nhắc bật thêm mục gỡ lỗi vẫn còn sau khi rút cáp.\n- Nâng cao: gõ \"ngan hang\" là thấy mục App ngân hàng.\n- Máy đã cài xong mà chưa nối được xe lần nào: app gửi một từ cho biết lý do, không có tên xe hay vị trí. Xem mục Quyền riêng tư.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.20/VexorAuto-0.8.20.apk",
+ "name": "VexorAuto-0.8.20.apk",
+ "size": 34645896,
+ "sha256": "14a05bf19cd234caf81b066c1d418dbd4522aecc5888c31257e2eb5d2e0a654d"
 }
