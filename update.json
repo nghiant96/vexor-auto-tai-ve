@@ -1,9 +1,9 @@
 {
- "version": "0.8.18",
- "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.18",
- "notes": "- Sửa lỗi app tự ngắt kết nối khi cắm cáp, làm màn hình xe bị đơ sau khi lên hình một lúc. Lỗi gặp trên VF MPV 7, xe khác hay bị ngắt khi cắm cáp cũng nên cập nhật.\n- Bong bóng tin nhắn: các nút không còn xê dịch khi có người khác nhắn đến lúc bạn đang mở.",
- "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.18/VexorAuto-0.8.18.apk",
- "name": "VexorAuto-0.8.18.apk",
- "size": 34612515,
- "sha256": "4ee7e9b73823be491e3ee86c54a381c2b2413d693e4b7993f73ca51720657c2e"
+ "version": "0.8.19",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.19",
+ "notes": "- Nhẹ máy hơn khi bật bong bóng bản đồ hoặc khi có tin nhắn chưa trả lời.\n- Báo lỗi dễ hơn: có ngay ở trang chính, ở đầu mục Trợ giúp và trong Góp ý.\n- Ô bản đồ báo \"đang mở trên điện thoại\": nếu điện thoại không chịu chuyển bản đồ về xe thì app tự mở lại bản đồ trong ô.\n- Xe mở Android Auto của Google thay vì Vexor Auto: mở Vexor Auto lúc cáp đang cắm, chờ khoảng 12 giây là thẻ \"Chặn giúp tôi\" hiện ra. Nút này dùng được cả khi đang bật App ngân hàng.\n- Thông báo lúc chưa cắm xe ghi \"Chưa nối với xe\", không còn câu tiếng Anh.\n- Máy yếu hoặc đang nóng: bong bóng được tính là một app đang mở, nên có thể có một ô chờ bạn chạm mới mở.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.19/VexorAuto-0.8.19.apk",
+ "name": "VexorAuto-0.8.19.apk",
+ "size": 34628891,
+ "sha256": "bff9e36fb9a63eff289babf078d77c91caa69d8143f496705b64d5f7ce6250c9"
 }
