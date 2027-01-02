@@ -1,9 +1,9 @@
 {
- "version": "0.8.14",
- "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.14",
- "notes": "- Phần Nâng cao gọn hơn: một danh sách, có ô tìm kiếm. Gõ “cỡ chữ” hay “co chu” đều ra.\n- Trang “Chỉnh giao diện trên xe” có hình màn hình xe, đổi cài đặt là thấy ngay trên điện thoại.\n- Thanh nút bên trái trên xe nhỏ lại một chút để nhường chỗ cho bản đồ. Muốn to hơn hay nhỏ hơn: vào Nâng cao, Chỉnh giao diện trên xe, Thanh nút.\n- Cỡ chữ và cỡ nút trên xe có trang riêng, chữ trong phần cài đặt dễ hiểu hơn.\n- Nếu ô bị đen hay lệch hình: vào Nâng cao, Kết nối xe, tắt “Vẽ ô nhẹ hơn”, rồi rút cáp và cắm lại.",
- "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.14/VexorAuto-0.8.14.apk",
- "name": "VexorAuto-0.8.14.apk",
- "size": 34514129,
- "sha256": "d77059b89debab469db1e8103a6a1984d6e6ef2303080ebf01bf8a2e2751ca02"
+ "version": "0.8.15",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.15",
+ "notes": "- Một số máy tắt màn hình điện thoại thì app trên xe cũng tắt. App giờ tự nhận ra máy như vậy, và trang chính có nút “Bật giúp tôi”: điện thoại tự tối đen mà xe vẫn chạy.\n- Ô bị tắt theo điện thoại ghi rõ lý do thay vì để đen.\n- Lớp tối của điện thoại phủ kín cả thanh điều hướng.\n- Khi gửi Báo lỗi có thêm số đo lúc tắt màn hình, để tìm đúng nguyên nhân từng máy. Không kèm tên app nào.\n- Khi dùng lớp tối, điện thoại vẫn mở khóa. Chỉ nên dùng khi bạn giữ máy bên mình.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.15/VexorAuto-0.8.15.apk",
+ "name": "VexorAuto-0.8.15.apk",
+ "size": 34530601,
+ "sha256": "a834ab1ff23de9dd3773396dcd78a4ba089683538b685a5e46423d2ae306ec03"
 }
