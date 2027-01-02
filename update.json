@@ -1,9 +1,9 @@
 {
- "version": "0.8.15",
- "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.15",
- "notes": "- Một số máy tắt màn hình điện thoại thì app trên xe cũng tắt. App giờ tự nhận ra máy như vậy, và trang chính có nút “Bật giúp tôi”: điện thoại tự tối đen mà xe vẫn chạy.\n- Ô bị tắt theo điện thoại ghi rõ lý do thay vì để đen.\n- Lớp tối của điện thoại phủ kín cả thanh điều hướng.\n- Khi gửi Báo lỗi có thêm số đo lúc tắt màn hình, để tìm đúng nguyên nhân từng máy. Không kèm tên app nào.\n- Khi dùng lớp tối, điện thoại vẫn mở khóa. Chỉ nên dùng khi bạn giữ máy bên mình.",
- "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.15/VexorAuto-0.8.15.apk",
- "name": "VexorAuto-0.8.15.apk",
- "size": 34530601,
- "sha256": "a834ab1ff23de9dd3773396dcd78a4ba089683538b685a5e46423d2ae306ec03"
+ "version": "0.8.16",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.16",
+ "notes": "- VietMap nổi: viên nhỏ hiện tốc độ và biển giới hạn nằm trên Google Maps. Trên xe, mở Bố cục rồi bấm VietMap nổi. Kéo đi, đổi cỡ hoặc đóng bằng ba nút hiện ra khi chạm vào.\n- Chỉnh cỡ thanh nút, chữ và nút bấm ngay trên xe: mở Bố cục, chọn Cỡ.\n- Đổi bố cục và đổi app được cả khi xe đang chạy. Video vẫn tự ẩn khi xe chạy. Khi lái xe, hãy để người ngồi cạnh thao tác.\n- Chỉ cho phép VietMap thì VietMap vào ô lớn, không còn ô trống chờ Google Maps.\n- Nếu máy bị văng app lúc mở ô, app tự chuyển về cách vẽ cũ ở lần mở sau.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.16/VexorAuto-0.8.16.apk",
+ "name": "VexorAuto-0.8.16.apk",
+ "size": 34546971,
+ "sha256": "3a017e0488408817ebe7d16b149dbfbc8e2832368e7add3f1b7e02d274beeadb"
 }
