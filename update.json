@@ -1,9 +1,9 @@
 {
- "version": "0.8.16",
- "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.16",
- "notes": "- VietMap nổi: viên nhỏ hiện tốc độ và biển giới hạn nằm trên Google Maps. Trên xe, mở Bố cục rồi bấm VietMap nổi. Kéo đi, đổi cỡ hoặc đóng bằng ba nút hiện ra khi chạm vào.\n- Chỉnh cỡ thanh nút, chữ và nút bấm ngay trên xe: mở Bố cục, chọn Cỡ.\n- Đổi bố cục và đổi app được cả khi xe đang chạy. Video vẫn tự ẩn khi xe chạy. Khi lái xe, hãy để người ngồi cạnh thao tác.\n- Chỉ cho phép VietMap thì VietMap vào ô lớn, không còn ô trống chờ Google Maps.\n- Nếu máy bị văng app lúc mở ô, app tự chuyển về cách vẽ cũ ở lần mở sau.",
- "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.16/VexorAuto-0.8.16.apk",
- "name": "VexorAuto-0.8.16.apk",
- "size": 34546971,
- "sha256": "3a017e0488408817ebe7d16b149dbfbc8e2832368e7add3f1b7e02d274beeadb"
+ "version": "0.8.17",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.17",
+ "notes": "- Bong bóng tin nhắn: có tin mới trên Zalo, Messenger hay app nhắn tin khác thì một viên tròn hiện trên màn hình xe, bản đồ giữ nguyên. Chạm vào để trả lời bằng câu có sẵn hoặc nghe đọc tin. Khi xe chạy, app không hiện nội dung tin. App nhắn tin phải cho trả lời ngay trong thông báo thì bong bóng mới hiện.\n- Bong bóng mở được app bất kỳ, như Waze hay Google Maps, không chỉ VietMap. Mở Bố cục, bấm Bong bóng, rồi chạm vào bong bóng và bấm nút có các ô vuông nhỏ để đổi app.\n- Gửi nhật ký lỗi thẳng cho Vexor Auto: mở Trợ giúp, bấm Báo lỗi, xem nội dung rồi bấm gửi. Chưa có mạng thì app nhắc gửi lại sau.\n- Khi màn hình xe bị đơ hoặc app bị tắt, app ghi lại nguyên nhân để dễ tìm lỗi hơn.\n- Bàn phím Laban Key ở lại trên điện thoại, để không bị co hẹp sau khi dùng trên xe.\n- Kéo bong bóng VietMap lần thứ hai vẫn đi theo tay.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.17/VexorAuto-0.8.17.apk",
+ "name": "VexorAuto-0.8.17.apk",
+ "size": 34612493,
+ "sha256": "3e3be511fd9488492a56402c147ddf8542cb449d1de228d5debcac99b53175ac"
 }
