@@ -1,9 +1,9 @@
 {
- "version": "0.8.13",
- "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.13",
- "notes": "- Bản đồ và video trên xe mượt hơn, app đỡ tốn sức hơn (điện thoại Android 14 trở lên).\n- Nhạc tự phát lại sau cuộc gọi.\n- Sửa một số trường hợp ô trên xe bị đen.\n- Kết nối ổn định hơn với xe khởi động chậm hoặc khi đường truyền khựng lại.\n- Nút Trang chủ và Quay lại trên xe về đúng màn hình chia ô.\n- Nếu ô bị đen hay lệch hình: vào Nâng cao, Cài đặt, Kết nối xe, tắt “Vẽ ô nhẹ hơn”, rồi rút cáp và cắm lại.",
- "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.13/VexorAuto-0.8.13.apk",
- "name": "VexorAuto-0.8.13.apk",
- "size": 34498041,
- "sha256": "99b84958720135f0fc447ef922cffbaf283bd8825b1c7a617ccafe657c9f73bf"
+ "version": "0.8.14",
+ "page": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/tag/v0.8.14",
+ "notes": "- Phần Nâng cao gọn hơn: một danh sách, có ô tìm kiếm. Gõ “cỡ chữ” hay “co chu” đều ra.\n- Trang “Chỉnh giao diện trên xe” có hình màn hình xe, đổi cài đặt là thấy ngay trên điện thoại.\n- Thanh nút bên trái trên xe nhỏ lại một chút để nhường chỗ cho bản đồ. Muốn to hơn hay nhỏ hơn: vào Nâng cao, Chỉnh giao diện trên xe, Thanh nút.\n- Cỡ chữ và cỡ nút trên xe có trang riêng, chữ trong phần cài đặt dễ hiểu hơn.\n- Nếu ô bị đen hay lệch hình: vào Nâng cao, Kết nối xe, tắt “Vẽ ô nhẹ hơn”, rồi rút cáp và cắm lại.",
+ "apk": "https://github.com/nghiant96/vexor-auto-tai-ve/releases/download/v0.8.14/VexorAuto-0.8.14.apk",
+ "name": "VexorAuto-0.8.14.apk",
+ "size": 34514129,
+ "sha256": "d77059b89debab469db1e8103a6a1984d6e6ef2303080ebf01bf8a2e2751ca02"
 }
